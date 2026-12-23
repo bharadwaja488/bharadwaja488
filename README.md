@@ -28,5 +28,7 @@ Plan up to seven days around a group budget. Try the Jaipur example and regenera
 
 | Area | Technologies used in my projects |
 | --- | --- |
-| Backend & data | <img src="https://skillicons.dev/icons?i=python,flask,mysql,postgres,supabase" height="32" alt="Python, Flask, MySQL, PostgreSQL and Supabase"> |
 | Frontend | <img src="https://skillicons.dev/icons?i=react,ts,nextjs" height="32" alt="React, TypeScript and Next.js"> |
+| Backend | <img src="https://skillicons.dev/icons?i=python,flask" height="32" alt="Python and Flask"> |
+| Database | <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase" height="32" alt="MySQL, PostgreSQL and Supabase"> |
+| Tools | <img src="https://skillicons.dev/icons?i=git,github,vercel,vitest" height="32" alt="Git, GitHub, Vercel and Vitest"> |
