@@ -6,23 +6,17 @@
 
 ## About Me
 
-I’m a computer science student learning how Python APIs, SQL databases and React interfaces work together. My two AI-assisted projects started with everyday questions. How do you see progress across weeks of workouts? How do you change one day of a trip without starting over?
+I’m a B.Tech computer science student in Andhra Pradesh, India, graduating in 2027. I’m looking for **full-time jobs and internships** in Python backend and full-stack development.
 
-I’m open to **full-time jobs and internships** in Python backend and full-stack development. [Connect on LinkedIn ↗](https://www.linkedin.com/in/nallamala-sai-bharadwaja-2a00852ba/)
+I used AI to generate the implementations of FitTrack and Tripzo. I’m using both projects to learn how web applications handle user data, validate inputs and connect to SQL databases.
 
-## My Projects
+## Featured Projects
 
-### [FitTrack](https://github.com/bharadwaja488/FitTrack) · Fitness tracker
-
-Log steps and workouts, set a weight goal and follow trends over time. The repository includes both the original Python console app and the web version.
-
-`Python` `Flask` `React` `MySQL` &nbsp; [Open FitTrack ↗](https://fittrack-pulse.vercel.app)
-
-### [Tripzo](https://github.com/bharadwaja488/Tripzo) · India travel planner
-
-Plan up to seven days around a group budget. Try the Jaipur example and regenerate day two to see how the cost changes while the rest of the itinerary stays in place.
-
-`TypeScript` `Next.js` `PostgreSQL` `Gemini API` &nbsp; [Try the planner ↗](https://tripzo-omega.vercel.app/plan)
+| Project | What to try | Stack |
+| --- | --- | --- |
+| [FitTrack](https://github.com/bharadwaja488/FitTrack) | [Open the tracker](https://fittrack-pulse.vercel.app) to log workouts and compare activity across dates. | Python, Flask, React, MySQL |
+| [Tripzo](https://github.com/bharadwaja488/Tripzo) | [Try the Jaipur example](https://tripzo-omega.vercel.app/plan) and change one day of a group trip. | Next.js, TypeScript, PostgreSQL |
+| [Prowider](https://github.com/bharadwaja488/Prowider) | [Follow the walkthrough](https://github.com/bharadwaja488/Prowider#walkthrough) for an AI-assisted service allocation demo. | Next.js, TypeScript, PostgreSQL |
 
 ## Tech Stack
 
@@ -32,3 +26,11 @@ Plan up to seven days around a group budget. Try the Jaipur example and regenera
 | Backend | <img src="https://skillicons.dev/icons?i=python,flask" height="32" alt="Python and Flask"> |
 | Database | <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase" height="32" alt="MySQL, PostgreSQL and Supabase"> |
 | Tools | <img src="https://skillicons.dev/icons?i=git,github,vercel,vitest" height="32" alt="Git, GitHub, Vercel and Vitest"> |
+
+## Currently Learning
+
+I’m practising [Python functions and recursion](https://github.com/bharadwaja488/python-practice), [SQL joins and aggregation](https://github.com/bharadwaja488/sql-practice), and how to test Flask APIs.
+
+## Connect With Me
+
+[Message me on LinkedIn](https://www.linkedin.com/in/nallamala-sai-bharadwaja-2a00852ba/) about Python backend and full-stack opportunities.
