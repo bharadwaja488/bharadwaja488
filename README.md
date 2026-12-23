@@ -4,19 +4,24 @@
 
 ![Pixel art of a laptop and steaming coffee overlooking a train crossing a river at sunset](./skyline.gif)
 
+[Portfolio](https://bharadwaja488.github.io/bharadwaja488/) · [Résumé (PDF)](https://bharadwaja488.github.io/bharadwaja488/Nallamala-Sai-Bharadwaja-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/nallamala-sai-bharadwaja-2a00852ba/)
+
 ## About Me
 
-I’m a B.Tech computer science student in Andhra Pradesh, India, graduating in 2027. I’m looking for **full-time jobs and internships** in Python backend and full-stack development.
+I’m a final-year computer science student in Ongole, India, graduating in May 2027. I’m looking for **full-time jobs and internships** in Python backend and full-stack development.
 
-I used AI to generate the implementations of FitTrack and Tripzo. I’m using both projects to learn how web applications handle user data, validate inputs and connect to SQL databases.
+I’m learning how Flask APIs and SQL databases work together, from filtering a workout history by account to validating a trip budget. I used AI to generate the project implementations. The [case studies](https://bharadwaja488.github.io/bharadwaja488/#projects) explain the design decisions and link to the tests.
 
 ## Featured Projects
 
-| Project | What to try | Stack |
-| --- | --- | --- |
-| [FitTrack](https://github.com/bharadwaja488/FitTrack) | [Open the tracker](https://fittrack-pulse.vercel.app) to log workouts and compare activity across dates. | Python, Flask, React, MySQL |
-| [Tripzo](https://github.com/bharadwaja488/Tripzo) | [Try the Jaipur example](https://tripzo-omega.vercel.app/plan) and change one day of a group trip. | Next.js, TypeScript, PostgreSQL |
-| [Prowider](https://github.com/bharadwaja488/Prowider) | [Follow the walkthrough](https://github.com/bharadwaja488/Prowider#walkthrough) for an AI-assisted service allocation demo. | Next.js, TypeScript, PostgreSQL |
+**[FitTrack](https://github.com/bharadwaja488/FitTrack)** · Python, Flask, React, MySQL  
+A console tracker that grew into a web dashboard for workouts and weight trends. [Open FitTrack](https://fittrack-pulse.vercel.app) · [API tests](https://github.com/bharadwaja488/FitTrack/blob/main/backend/tests/test_api.py)
+
+**[Tripzo](https://github.com/bharadwaja488/Tripzo)** · Next.js, TypeScript, PostgreSQL  
+Plan a group trip in India and change one day without counting return fares twice. [Try Jaipur](https://tripzo-omega.vercel.app/plan) · [Budget tests](https://github.com/bharadwaja488/Tripzo/blob/main/tests/unit.test.ts)
+
+**[Prowider](https://github.com/bharadwaja488/Prowider)** · Next.js, TypeScript, PostgreSQL  
+An assignment demo that routes requests to providers with available capacity. [Walkthrough](https://github.com/bharadwaja488/Prowider#walkthrough) · [Database tests](https://github.com/bharadwaja488/Prowider/blob/main/tests/database.sql)
 
 ## Tech Stack
 
