@@ -4,13 +4,13 @@
 
 ![Pixel art of a laptop and steaming coffee overlooking a train crossing a river at sunset](./skyline.gif)
 
-## `whoami`
+## About Me
 
 I’m a computer science student learning how Python APIs, SQL databases and React interfaces work together. My two AI-assisted projects started with everyday questions. How do you see progress across weeks of workouts? How do you change one day of a trip without starting over?
 
 I’m open to **full-time jobs and internships** in Python backend and full-stack development. [Connect on LinkedIn ↗](https://www.linkedin.com/in/nallamala-sai-bharadwaja-2a00852ba/)
 
-## `ls projects`
+## My Projects
 
 ### [FitTrack](https://github.com/bharadwaja488/FitTrack) · Fitness tracker
 
@@ -24,7 +24,7 @@ Plan up to seven days around a group budget. Try the Jaipur example and regenera
 
 `TypeScript` `Next.js` `PostgreSQL` `Gemini API` &nbsp; [Try the planner ↗](https://tripzo-omega.vercel.app/plan)
 
-## `ls stack`
+## Tech Stack
 
 | Area | Technologies used in my projects |
 | --- | --- |
