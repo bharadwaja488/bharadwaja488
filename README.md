@@ -8,7 +8,7 @@
 
 I’m a computer science student learning how Python APIs, SQL databases and React interfaces work together. My two AI-assisted projects started with everyday questions. How do you see progress across weeks of workouts? How do you change one day of a trip without starting over?
 
-I’m open to **Python backend and full-stack internships**. [Connect on LinkedIn ↗](https://www.linkedin.com/in/nallamala-sai-bharadwaja-2a00852ba/)
+I’m open to **full-time jobs and internships** in Python backend and full-stack development. [Connect on LinkedIn ↗](https://www.linkedin.com/in/nallamala-sai-bharadwaja-2a00852ba/)
 
 ## `ls projects`
 
